@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gptbpe"
+version = "0.1.0"
+description = "A GPT-2-inspired byte-level BPE tokenizer built from scratch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+authors = [
+    {name = "Ananda Rimal"}
+]
+
+keywords = [
+    "bpe",
+    "tokenizer",
+    "gpt",
+    "llm",
+    "byte-pair-encoding",
+    "nlp"
+]
+
+dependencies = [
+    "regex",
+    "tqdm"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Operating System :: OS Independent"
+]
+
+[project.optional-dependencies]
+training = ["datasets"]
+
+[project.urls]
+Homepage = "https://github.com/AnandaRimal/GPTBPE"
+Repository = "https://github.com/AnandaRimal/GPTBPE"
+Issues = "https://github.com/AnandaRimal/GPTBPE/issues"
+
+[tool.setuptools]
+packages = ["gptbpe"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+gptbpe = ["models/*.json"]

@@ -1,0 +1,29 @@
+# Training dataset
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging files
+build/
+dist/
+*.egg-info/
+
+# Cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credentials
+.env
+.pypirc
+
+# Operating system files
+.DS_Store
+Thumbs.db
